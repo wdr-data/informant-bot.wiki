@@ -1,4 +1,4 @@
-We use server-side tracking by[Mapp](https://docs.mapp.com/display/ST/Server-to-Server+Tracking).
+We use server-side tracking by [Mapp](https://docs.mapp.com/display/ST/Server-to-Server+Tracking).
 
 Tracking is implemented as OPT-IN.
 
@@ -32,7 +32,7 @@ These Parameters are then matched to the corresponding tracking analytics parame
 `ck104=blocked` (Number of Users, we don't reach with our Push anymore)  
 `cp25=tags` (either string or list of strings)  
 
-Details of implementation: `https://github.com/wdr-data/informant-bot/blob/master/lib/webtrekk.js`
+[See details of implementation](https://github.com/wdr-data/informant-bot/blob/master/lib/webtrekk.js)
 
 
 
